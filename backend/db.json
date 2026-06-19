@@ -1,0 +1,326 @@
+{
+  "users": [
+    {
+      "_id": "47ca9117-abfd-433e-a50b-8806dfa11712",
+      "email": "test@bookbuddy.ai",
+      "name": "Test Admin",
+      "password_hash": "$2b$12$xs1w8wB5Mn//sMWPyjm6muMOG1JgDRiWIXEjyzND.NRlK6OG1Vms.",
+      "role": "admin",
+      "avatar_url": null,
+      "is_active": true,
+      "created_at": "2026-06-18T20:07:16.131416",
+      "updated_at": "2026-06-18T20:07:16.131416"
+    },
+    {
+      "_id": "935d9919-627e-4bac-a4c9-cd2a6d3b4a36",
+      "email": "dgrdg@gmail.com",
+      "name": "uysefvgesufgyw",
+      "password_hash": "$2b$12$3z9.HbE053Tk8kgoWo6X8uzxCOOareB3Pfy39B.inEnI1EZqgpdkC",
+      "role": "user",
+      "avatar_url": null,
+      "is_active": true,
+      "created_at": "2026-06-18T20:14:59.238279",
+      "updated_at": "2026-06-18T20:14:59.238279"
+    },
+    {
+      "_id": "e3fcebe2-2a07-4180-9123-252778015fdf",
+      "email": "xvxvxv@gmail.com",
+      "name": "dvxvdbvdbdc",
+      "password_hash": "$2b$12$sdzMsHUIfESxiMU22npEiu9COMw1vfvlcoIrHfEb5mg6SUXipj9NW",
+      "role": "user",
+      "avatar_url": null,
+      "is_active": true,
+      "created_at": "2026-06-18T20:35:59.891893",
+      "updated_at": "2026-06-18T20:35:59.891893"
+    }
+  ],
+  "books": [
+    {
+      "_id": "09a599b6-66f3-4cc8-b384-7aec0ea5c592",
+      "title": "media__1781809034153",
+      "author": "Unknown Author",
+      "filename": "media__1781809034153.pdf",
+      "file_path": "C:\\Users\\nigam\\.gemini\\antigravity\\scratch\\bookbuddy-ai\\backend\\uploads\\media__1781809034153.pdf",
+      "total_pages": 0,
+      "description": null,
+      "category": "General",
+      "cover_color": "#8b5cf6",
+      "chunk_count": 0,
+      "processing_status": "ready",
+      "uploaded_by": "47ca9117-abfd-433e-a50b-8806dfa11712",
+      "is_indexed": false,
+      "created_at": "2026-06-18T20:07:16.143044",
+      "updated_at": "2026-06-18T20:07:16.143044"
+    },
+    {
+      "_id": "6c991c74-fd39-4678-bf13-b6a23beb8910",
+      "title": "media__1781809034201",
+      "author": "Unknown Author",
+      "filename": "media__1781809034201.pdf",
+      "file_path": "C:\\Users\\nigam\\.gemini\\antigravity\\scratch\\bookbuddy-ai\\backend\\uploads\\media__1781809034201.pdf",
+      "total_pages": 0,
+      "description": null,
+      "category": "General",
+      "cover_color": "#8b5cf6",
+      "chunk_count": 0,
+      "processing_status": "ready",
+      "uploaded_by": "47ca9117-abfd-433e-a50b-8806dfa11712",
+      "is_indexed": false,
+      "created_at": "2026-06-18T20:07:46.907471",
+      "updated_at": "2026-06-18T20:07:46.907471"
+    },
+    {
+      "_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+      "title": "media__1781809034265",
+      "author": "Unknown Author",
+      "filename": "media__1781809034265.pdf",
+      "file_path": "C:\\Users\\nigam\\.gemini\\antigravity\\scratch\\bookbuddy-ai\\backend\\uploads\\media__1781809034265.pdf",
+      "total_pages": 0,
+      "description": null,
+      "category": "General",
+      "cover_color": "#8b5cf6",
+      "chunk_count": 0,
+      "processing_status": "ready",
+      "uploaded_by": "47ca9117-abfd-433e-a50b-8806dfa11712",
+      "is_indexed": false,
+      "created_at": "2026-06-18T20:07:58.950418",
+      "updated_at": "2026-06-18T20:07:58.950418"
+    },
+    {
+      "_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "title": "media__1781809034373",
+      "author": "Unknown Author",
+      "filename": "media__1781809034373.pdf",
+      "file_path": "C:\\Users\\nigam\\.gemini\\antigravity\\scratch\\bookbuddy-ai\\backend\\uploads\\media__1781809034373.pdf",
+      "total_pages": 0,
+      "description": null,
+      "category": "General",
+      "cover_color": "#8b5cf6",
+      "chunk_count": 0,
+      "processing_status": "pending",
+      "uploaded_by": "47ca9117-abfd-433e-a50b-8806dfa11712",
+      "is_indexed": false,
+      "created_at": "2026-06-18T20:08:17.697200",
+      "updated_at": "2026-06-18T20:08:17.697200"
+    }
+  ],
+  "chat_sessions": [
+    {
+      "_id": "a9ff3b10-2098-43a4-9fea-3423ca91053a",
+      "user_id": "935d9919-627e-4bac-a4c9-cd2a6d3b4a36",
+      "book_id": null,
+      "title": "Study Session: media__1781809034373",
+      "mode": "simple",
+      "created_at": "2026-06-18T20:15:11.209722",
+      "updated_at": "2026-06-18T20:15:11.209722"
+    },
+    {
+      "_id": "b7f7d0f7-7cd1-4adb-8478-560f28319496",
+      "user_id": "935d9919-627e-4bac-a4c9-cd2a6d3b4a36",
+      "book_id": null,
+      "title": "hello",
+      "mode": "revision",
+      "created_at": "2026-06-18T20:15:22.021626",
+      "updated_at": "2026-06-18T20:15:22.021626"
+    },
+    {
+      "_id": "0cea9ad1-d8d7-41b6-91ad-01bb1f570475",
+      "user_id": "935d9919-627e-4bac-a4c9-cd2a6d3b4a36",
+      "book_id": null,
+      "title": "Discussion: media__1781809034373...",
+      "mode": "simple",
+      "created_at": "2026-06-18T20:18:09.555061",
+      "updated_at": "2026-06-18T20:18:09.555061"
+    },
+    {
+      "_id": "8b2dda85-20c2-4d27-8a9e-647de9065f33",
+      "user_id": "935d9919-627e-4bac-a4c9-cd2a6d3b4a36",
+      "book_id": null,
+      "title": "hello",
+      "mode": "simple",
+      "created_at": "2026-06-18T20:18:13.519555",
+      "updated_at": "2026-06-18T20:18:13.519555"
+    },
+    {
+      "_id": "6055acc9-0e89-476c-ad8d-ef3d5d15e3a2",
+      "user_id": "935d9919-627e-4bac-a4c9-cd2a6d3b4a36",
+      "book_id": null,
+      "title": "hello",
+      "mode": "simple",
+      "created_at": "2026-06-18T20:18:27.202183",
+      "updated_at": "2026-06-18T20:18:27.202183"
+    },
+    {
+      "_id": "e3de532e-68c9-4962-b857-6044029f4564",
+      "user_id": "e3fcebe2-2a07-4180-9123-252778015fdf",
+      "book_id": null,
+      "title": "Discussion: media__1781809034265...",
+      "mode": "simple",
+      "created_at": "2026-06-18T20:36:08.093348",
+      "updated_at": "2026-06-18T20:36:08.093348"
+    },
+    {
+      "_id": "77fc7d5d-f431-4cc8-ba6c-919348e6fc04",
+      "user_id": "e3fcebe2-2a07-4180-9123-252778015fdf",
+      "book_id": null,
+      "title": "h",
+      "mode": "simple",
+      "created_at": "2026-06-18T20:36:11.559416",
+      "updated_at": "2026-06-18T20:36:11.559416"
+    },
+    {
+      "_id": "d06c5f26-4224-4264-add8-77cfc11fee31",
+      "user_id": "e3fcebe2-2a07-4180-9123-252778015fdf",
+      "book_id": null,
+      "title": "heloo",
+      "mode": "genz",
+      "created_at": "2026-06-18T20:36:26.023013",
+      "updated_at": "2026-06-18T20:36:26.023013"
+    },
+    {
+      "_id": "ee3591ee-4eed-4eb9-8064-e4ce0d249c1d",
+      "user_id": "e3fcebe2-2a07-4180-9123-252778015fdf",
+      "book_id": null,
+      "title": "Study Session: media__1781809034373",
+      "mode": "simple",
+      "created_at": "2026-06-18T20:37:57.965272",
+      "updated_at": "2026-06-18T20:37:57.965272"
+    },
+    {
+      "_id": "45885c31-d1bf-4c65-9139-35d9993b00ef",
+      "user_id": "e3fcebe2-2a07-4180-9123-252778015fdf",
+      "book_id": null,
+      "title": "Study Session: media__1781809034265",
+      "mode": "simple",
+      "created_at": "2026-06-18T20:38:07.136956",
+      "updated_at": "2026-06-18T20:38:07.136956"
+    }
+  ],
+  "chat_messages": [
+    {
+      "_id": "cb47886f-dbb8-4cff-af53-76be39643981",
+      "session_id": "b7f7d0f7-7cd1-4adb-8478-560f28319496",
+      "role": "user",
+      "content": "hello",
+      "citations": null,
+      "created_at": "2026-06-18T20:15:22.023200"
+    },
+    {
+      "_id": "78854468-15ab-4a1c-954b-b09a09690553",
+      "session_id": "8b2dda85-20c2-4d27-8a9e-647de9065f33",
+      "role": "user",
+      "content": "hello",
+      "citations": null,
+      "created_at": "2026-06-18T20:18:13.521554"
+    },
+    {
+      "_id": "1e18f1ce-d673-4525-8eb0-b0435ac2d3b1",
+      "session_id": "6055acc9-0e89-476c-ad8d-ef3d5d15e3a2",
+      "role": "user",
+      "content": "hello",
+      "citations": null,
+      "created_at": "2026-06-18T20:18:27.204248"
+    },
+    {
+      "_id": "675a36a0-c431-407a-b680-f6a7dca533ca",
+      "session_id": "77fc7d5d-f431-4cc8-ba6c-919348e6fc04",
+      "role": "user",
+      "content": "h",
+      "citations": null,
+      "created_at": "2026-06-18T20:36:11.561293"
+    },
+    {
+      "_id": "0baaf3ef-c2c7-4c67-8e8b-501dbaa21d86",
+      "session_id": "d06c5f26-4224-4264-add8-77cfc11fee31",
+      "role": "user",
+      "content": "heloo",
+      "citations": null,
+      "created_at": "2026-06-18T20:36:26.024519"
+    }
+  ],
+  "quizzes": [
+    {
+      "_id": "057ec546-0b93-429a-9bae-e7a307614374",
+      "user_id": "e3fcebe2-2a07-4180-9123-252778015fdf",
+      "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+      "title": "media__1781809034265 \u2014 Medium Quiz",
+      "questions": [
+        {
+          "question": "According to Dorrit Cohn, what is a significant challenge posed by the various mutations of biography as a genre?",
+          "type": "mcq",
+          "options": [
+            "A. The difficulty for biographers to choose a stable narrative structure.",
+            "B. The reader's inability to distinguish between different supposedly different biographical modes.",
+            "C. The resistance of theoreticians to name new genre expansions.",
+            "D. The inherent instability of historical facts in any biographical work."
+          ],
+          "correct_answer": "B. The reader's inability to distinguish between different supposedly different biographical modes.",
+          "explanation": "Page 81 states: 'Critic Dorrit Cohn questions the whole notion of biography as a stable genre by describing a variety of mutations from the form... Cohn's point is simply that the reader has difficulty distinguishing among these supposedly different modes.'",
+          "topic": "Genre Theory and Biography",
+          "difficulty": "medium"
+        },
+        {
+          "question": "Which of the following is NOT described as a characteristic of popular biography in the provided text?",
+          "type": "mcq",
+          "options": [
+            "A. Simplifying character and providing only a sketch of the subject.",
+            "B. Using an excited, almost shrill tone to persuade the reader.",
+            "C. Emphasizing a deep understanding of the subject's motivations.",
+            "D. Utilizing often slangy language for easy readability."
+          ],
+          "correct_answer": "C. Emphasizing a deep understanding of the subject's motivations.",
+          "explanation": "Page 152 states that in popular biography, 'There is seldom any attempt to understand why the subject acted as she did,' contrasting with options A, B, and D which are all mentioned as characteristics.",
+          "topic": "Characteristics of Popular Biography",
+          "difficulty": "medium"
+        },
+        {
+          "question": "The questioning of traditional biography's 'realist fallacy' was primarily driven by what change in perspective?",
+          "type": "mcq",
+          "options": [
+            "A. A shift towards biographies focused solely on marginalized subjects.",
+            "B. The realization that biographers often rely on fictionalized dialogue.",
+            "C. The recognition that the self is mutable and flexible, not unitary.",
+            "D. The increased interest in anthropology's 'noncelebratory histories.'"
+          ],
+          "correct_answer": "C. The recognition that the self is mutable and flexible, not unitary.",
+          "explanation": "Page 160 states: 'traditional biography questioned its reliance on 'a realist fallacy' that believes in 'a coherent, essentially unchanging and unitary self'... When the reader's concept of a self became mutable and flexible, the rationale for biography changed.'",
+          "topic": "Evolution of Biographical Theory",
+          "difficulty": "medium"
+        },
+        {
+          "question": "According to the text, what is the primary task of a historiographer?",
+          "type": "mcq",
+          "options": [
+            "A. To challenge the factual basis of historical events.",
+            "B. To create a fictionalized account of past events.",
+            "C. To transfer events and facts into the narrative framework of a story.",
+            "D. To ensure the reader can distinguish between different genre modes."
+          ],
+          "correct_answer": "C. To transfer events and facts into the narrative framework of a story.",
+          "explanation": "Page 81 explicitly states: 'it is the task of the historiographer to transfer the events, the facts, to the narrative framework of a story.'",
+          "topic": "Historiography and Narrative",
+          "difficulty": "medium"
+        },
+        {
+          "question": "According to the text, which group of writers has particularly accelerated changes in once-impermeable genre boundaries?",
+          "type": "mcq",
+          "options": [
+            "A. Scholarly researchers",
+            "B. Popular biographers",
+            "C. Women writers",
+            "D. Important theoreticians"
+          ],
+          "correct_answer": "C. Women writers",
+          "explanation": "Page 152 mentions Joyce Carol Oates describing genre shifts and states: 'such change\u2014particularly in writing by women\u2014has accelerated.' This is also supported by the discussion on page 81 about Hellman, Stein, and Woolf.",
+          "topic": "Genre Evolution and Influence",
+          "difficulty": "medium"
+        }
+      ],
+      "difficulty": "medium",
+      "total_questions": 5,
+      "score": null,
+      "completed_at": null,
+      "created_at": "2026-06-18T20:36:51.610178"
+    }
+  ]
+}
