@@ -100,9 +100,75 @@ async def generate_flashcards(
         created_cards.append(card)
 
     if created_cards:
-        await db.flashcards.insert_many([c.to_dict() for c in created_cards])
+        for c in created_cards:
+            await db.flashcards.insert_one(c.to_dict())
 
     return [_card_dict(c) for c in created_cards]
+
+
+@router.get("/decks")
+async def get_flashcard_decks(
+    current_user: Annotated[User, Depends(get_current_user)],
+    db: Annotated[any, Depends(get_db)],
+) -> list[dict]:
+    """Get all flashcard decks (grouped by book) for the user."""
+    cursor = db.flashcards.find({"user_id": current_user.id})
+    cards = [Flashcard(**c) for c in await cursor.to_list(None)]
+    
+    decks_by_book = {}
+    for c in cards:
+        if c.book_id not in decks_by_book:
+            decks_by_book[c.book_id] = []
+        decks_by_book[c.book_id].append(c)
+        
+    result = []
+    for book_id, book_cards in decks_by_book.items():
+        book_doc = await db.books.find_one({"_id": book_id})
+        book_title = book_doc.get("title", "Unknown Book") if book_doc else "Unknown Book"
+        
+        mastered = sum(1 for c in book_cards if c.mastered)
+        total = len(book_cards)
+        
+        result.append({
+            "id": book_id,
+            "bookId": book_id,
+            "bookTitle": book_title,
+            "total": total,
+            "mastered": mastered,
+            "learning": total - mastered,
+            "newCards": 0,
+            "flashcards": [_card_dict(c) for c in book_cards]
+        })
+    return result
+
+
+@router.get("/decks/{book_id}")
+async def get_flashcard_deck(
+    book_id: str,
+    current_user: Annotated[User, Depends(get_current_user)],
+    db: Annotated[any, Depends(get_db)],
+) -> dict:
+    """Get a specific flashcard deck by book ID."""
+    book_doc = await db.books.find_one({"_id": book_id})
+    if not book_doc:
+        raise HTTPException(status_code=404, detail="Book not found")
+        
+    cursor = db.flashcards.find({"user_id": current_user.id, "book_id": book_id})
+    book_cards = [Flashcard(**c) for c in await cursor.to_list(None)]
+    
+    mastered = sum(1 for c in book_cards if c.mastered)
+    total = len(book_cards)
+    
+    return {
+        "id": book_id,
+        "bookId": book_id,
+        "bookTitle": book_doc.get("title", "Unknown Book"),
+        "total": total,
+        "mastered": mastered,
+        "learning": total - mastered,
+        "newCards": 0,
+        "flashcards": [_card_dict(c) for c in book_cards]
+    }
 
 
 @router.get("/")

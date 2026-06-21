@@ -109,28 +109,15 @@ async def generate_notes(
             detail=f"Notes generation failed: {str(exc)}",
         )
 
-    # Build a markdown string from the structured output to persist
-    sections = notes_data.get("sections", [])
-    md_parts = [f"# {notes_data.get('title', book.title)}\n"]
-    for section in sections:
-        heading = section.get("heading", "")
-        content = section.get("content", "")
-        page_refs = section.get("page_refs", [])
-        ref_str = f" (Pages: {', '.join(str(p) for p in page_refs)})" if page_refs else ""
-        md_parts.append(f"\n## {heading}{ref_str}\n\n{content}")
-
     note = Note(
         user_id=current_user.id,
         book_id=body.book_id,
-        content="\n".join(md_parts),
+        content=notes_data,
         chapter_ref=body.chapter_hint,
     )
     await db.notes.insert_one(note.to_dict())
 
-    return {
-        "note": _note_dict(note),
-        "structured": notes_data,
-    }
+    return _note_dict(note)
 
 
 @router.get("/")

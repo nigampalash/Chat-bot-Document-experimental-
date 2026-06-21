@@ -115,7 +115,9 @@ async def ask(
 
     # Run RAG
     try:
-        response = await rag_pipeline.query_rag(
+        from fastapi.concurrency import run_in_threadpool
+        response = await run_in_threadpool(
+            rag_pipeline.query_rag,
             question=body.question,
             book_ids=body.book_ids,
             mode=mode,

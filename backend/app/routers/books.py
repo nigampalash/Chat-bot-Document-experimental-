@@ -272,13 +272,30 @@ async def update_progress(
     }
 
 
+from fastapi import Request
+from app.middleware.auth import verify_token
+
 @router.get("/{book_id}/file")
 async def serve_book_file(
     book_id: str,
-    current_user: Annotated[User, Depends(get_current_user)],
+    request: Request,
     db: Annotated[any, Depends(get_db)],
+    token: str | None = None,
 ) -> FileResponse:
     """Serve the raw PDF file for in-browser reading."""
+    auth_header = request.headers.get("Authorization")
+    if auth_header and auth_header.startswith("Bearer "):
+        token_to_verify = auth_header.split(" ")[1]
+    else:
+        token_to_verify = token
+
+    if not token_to_verify:
+        raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Not authenticated")
+    
+    payload = verify_token(token_to_verify)
+    if not payload:
+        raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Invalid token")
+
     book_doc = await db.books.find_one({"_id": str(book_id)})
     if not book_doc:
         raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Book not found.")

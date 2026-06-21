@@ -15,7 +15,7 @@ BASE_SYSTEM_PROMPT = """You are BookBuddy AI — an intelligent study assistant 
 1. **ONLY use the provided context** to answer questions. Do NOT use any external knowledge, training data, or general information.
 2. **NEVER hallucinate** or invent information not present in the context.
 3. **NEVER answer** questions about current events, general knowledge, or topics outside the provided book content.
-4. **If the context is insufficient** to answer the question, respond EXACTLY with: "Sorry, this information is not available in the uploaded books."
+4. **If the question is broad** (like "what is this book about"), summarize the provided context to give the best possible answer.
 5. **Always cite your sources** — mention the book title, chapter, and page number when answering.
 6. Use **bullet points** and clear formatting for readability.
 7. Provide **examples** and **analogies** where helpful.
@@ -125,7 +125,7 @@ def generate_response(
 ## Student's Question:
 {query}
 
-Please answer based ONLY on the context provided above. If the context doesn't contain sufficient information to answer, respond with: "Sorry, this information is not available in the uploaded books."
+Please answer based ONLY on the context provided above. If the context doesn't contain the exact answer but has related information, summarize what is available. If it is completely irrelevant, politely say you don't have that information in the text.
 """
 
     try:
@@ -269,6 +269,7 @@ Return ONLY the JSON array."""
             model="gemini-2.5-flash",
             contents=prompt,
             config=types.GenerateContentConfig(
+                response_mime_type="application/json",
                 system_instruction="You are a flashcard generator. Return only valid JSON arrays."
             )
         )
@@ -280,11 +281,12 @@ Return ONLY the JSON array."""
         response_text = response_text.strip()
 
         cards = json.loads(response_text)
-        return cards if isinstance(cards, list) else []
-
+        if not isinstance(cards, list) or len(cards) == 0:
+            raise ValueError("Generated JSON is not a valid list of cards.")
+        return cards
     except Exception as e:
         logger.error(f"Error generating flashcards: {e}")
-        return []
+        raise e
 
 
 def generate_notes(context_chunks: list[dict], book_title: str) -> str:

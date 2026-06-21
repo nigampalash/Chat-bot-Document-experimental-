@@ -20,6 +20,7 @@
 | 📊 **Analytics** | Reading time, quiz scores, weak/strong areas |
 | 👑 **Admin Panel** | Upload PDFs, manage books, rebuild embeddings |
 | 🌙 **Dark Mode** | Premium dark/light mode with glassmorphism |
+| 🔒 **Secure Reader** | Authenticated PDF viewer preventing unauthorized access |
 
 ---
 

@@ -20,11 +20,12 @@ export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mounted, setMounted] = useState(false);
+  const [authed, setAuthed] = useState(false);
   const { theme, setTheme } = useTheme();
-  const authed = typeof window !== "undefined" && isAuthenticated();
 
   useEffect(() => {
     setMounted(true);
+    setAuthed(isAuthenticated());
     const handleScroll = () => setScrolled(window.scrollY > 20);
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
@@ -83,7 +84,9 @@ export function Navbar() {
                   )}
                 </button>
               )}
-              {authed ? (
+              {!mounted ? (
+                <div className="w-[180px]" />
+              ) : authed ? (
                 <Button asChild variant="default" size="sm">
                   <Link href="/dashboard">
                     Go to Dashboard
@@ -138,12 +141,20 @@ export function Navbar() {
                 </a>
               ))}
               <div className="pt-3 border-t border-white/8 space-y-2">
-                <Button asChild variant="outline" className="w-full">
-                  <Link href="/login">Sign In</Link>
-                </Button>
-                <Button asChild variant="default" className="w-full">
-                  <Link href="/register">Get Started Free</Link>
-                </Button>
+                {!mounted ? null : authed ? (
+                  <Button asChild variant="default" className="w-full">
+                    <Link href="/dashboard">Go to Dashboard</Link>
+                  </Button>
+                ) : (
+                  <>
+                    <Button asChild variant="outline" className="w-full">
+                      <Link href="/login">Sign In</Link>
+                    </Button>
+                    <Button asChild variant="default" className="w-full">
+                      <Link href="/register">Get Started Free</Link>
+                    </Button>
+                  </>
+                )}
               </div>
             </div>
           </motion.div>

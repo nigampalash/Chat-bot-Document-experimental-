@@ -32,6 +32,17 @@
       "is_active": true,
       "created_at": "2026-06-18T20:35:59.891893",
       "updated_at": "2026-06-18T20:35:59.891893"
+    },
+    {
+      "_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "email": "palash@gmail.com",
+      "name": "palash",
+      "password_hash": "$2b$12$xvaDAG9gD4TSpA4MDA0pxOIEgh5gkZvSWiBbc44DQXCu7zFEs0IUe",
+      "role": "user",
+      "avatar_url": null,
+      "is_active": true,
+      "created_at": "2026-06-21T19:30:00.058679",
+      "updated_at": "2026-06-21T19:30:00.058679"
     }
   ],
   "books": [
@@ -194,6 +205,177 @@
       "mode": "simple",
       "created_at": "2026-06-18T20:38:07.136956",
       "updated_at": "2026-06-18T20:38:07.136956"
+    },
+    {
+      "_id": "efb4d2a6-4aaf-42f0-aa96-400a1dfbdf6c",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "title": "Discussion: media__1781809034373...",
+      "mode": "simple",
+      "created_at": "2026-06-21T19:30:14.095657",
+      "updated_at": "2026-06-21T19:30:14.095657"
+    },
+    {
+      "_id": "7df4d8e7-a7cf-4d37-863b-5339a7bdb88e",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "title": "Discussion: media__1781809034373...",
+      "mode": "genz",
+      "created_at": "2026-06-21T19:43:53.897202",
+      "updated_at": "2026-06-21T19:43:53.897202"
+    },
+    {
+      "_id": "e8f96e90-2d0e-47ab-9a49-941471eb26b6",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "title": "Study Session: media__1781809034373",
+      "mode": "simple",
+      "created_at": "2026-06-21T19:44:18.458250",
+      "updated_at": "2026-06-21T19:44:18.458250"
+    },
+    {
+      "_id": "676773b0-1752-4ffd-8837-93a91453431b",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+      "title": "Discussion: media__1781809034265...",
+      "mode": "genz",
+      "created_at": "2026-06-21T19:44:36.571906",
+      "updated_at": "2026-06-21T19:44:36.571906"
+    },
+    {
+      "_id": "45d8866b-099e-4252-8a33-9e8a21961ff4",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+      "title": "Discussion: media__1781809034265...",
+      "mode": "genz",
+      "created_at": "2026-06-21T20:01:15.622735",
+      "updated_at": "2026-06-21T20:01:15.622735"
+    },
+    {
+      "_id": "aaa63a51-06bc-4c5c-913b-acc44e60c38c",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "title": "Study Session: media__1781809034373",
+      "mode": "simple",
+      "created_at": "2026-06-21T20:28:03.106865",
+      "updated_at": "2026-06-21T20:28:03.106865"
+    },
+    {
+      "_id": "6d658f5e-2d44-43b8-a8fe-6e8121424b1b",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "title": "Study Session: media__1781809034373",
+      "mode": "simple",
+      "created_at": "2026-06-21T20:29:48.674239",
+      "updated_at": "2026-06-21T20:29:48.674239"
+    },
+    {
+      "_id": "991eccf8-e8d9-4b04-a1ed-fb5e02e9d419",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "title": "Study Session: media__1781809034373",
+      "mode": "simple",
+      "created_at": "2026-06-21T20:35:35.570637",
+      "updated_at": "2026-06-21T20:35:35.570637"
+    },
+    {
+      "_id": "9efd2125-09a0-44a9-9352-a4833774bc74",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "title": "Study Session: media__1781809034373",
+      "mode": "simple",
+      "created_at": "2026-06-21T20:35:57.315411",
+      "updated_at": "2026-06-21T20:35:57.315411"
+    },
+    {
+      "_id": "7ff48c52-f114-4879-92ea-d14e819b0de8",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "title": "Study Session: media__1781809034373",
+      "mode": "simple",
+      "created_at": "2026-06-21T20:35:57.337566",
+      "updated_at": "2026-06-21T20:35:57.337566"
+    },
+    {
+      "_id": "9c8d886e-9468-4adb-b3c1-c38d33aba266",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "title": "Study Session: media__1781809034373",
+      "mode": "simple",
+      "created_at": "2026-06-21T20:37:29.812747",
+      "updated_at": "2026-06-21T20:37:29.812747"
+    },
+    {
+      "_id": "b6a90a0d-b385-4536-81c9-e434168ef960",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "title": "Study Session: media__1781809034373",
+      "mode": "simple",
+      "created_at": "2026-06-21T20:37:41.289479",
+      "updated_at": "2026-06-21T20:37:41.289479"
+    },
+    {
+      "_id": "733bf9c6-c1be-4179-856b-c26cbae062c9",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "title": "Study Session: media__1781809034373",
+      "mode": "simple",
+      "created_at": "2026-06-21T20:37:43.447266",
+      "updated_at": "2026-06-21T20:37:43.447266"
+    },
+    {
+      "_id": "78f499a1-0db5-41df-849c-34436407b1ae",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "title": "Study Session: media__1781809034373",
+      "mode": "simple",
+      "created_at": "2026-06-21T20:37:44.595087",
+      "updated_at": "2026-06-21T20:37:44.595087"
+    },
+    {
+      "_id": "24028a0b-458c-488b-8018-2719f4c70d9d",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "title": "Study Session: media__1781809034373",
+      "mode": "simple",
+      "created_at": "2026-06-21T20:37:45.571549",
+      "updated_at": "2026-06-21T20:37:45.571549"
+    },
+    {
+      "_id": "0d8bedb4-64e5-4b0b-b422-99050a6d4a42",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "title": "Study Session: media__1781809034373",
+      "mode": "simple",
+      "created_at": "2026-06-21T20:38:08.530204",
+      "updated_at": "2026-06-21T20:38:08.530204"
+    },
+    {
+      "_id": "5b3ba01a-ea45-4a34-a54a-72f1067293ba",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "title": "Study Session: media__1781809034373",
+      "mode": "simple",
+      "created_at": "2026-06-21T20:38:08.549374",
+      "updated_at": "2026-06-21T20:38:08.549374"
+    },
+    {
+      "_id": "8caba394-5ed1-46c8-a48c-ba15f2343061",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "title": "Study Session: media__1781809034373",
+      "mode": "simple",
+      "created_at": "2026-06-21T20:39:35.192741",
+      "updated_at": "2026-06-21T20:39:35.192741"
+    },
+    {
+      "_id": "7f32197e-f20a-41ce-91e4-d06cc6c88e99",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "title": "Study Session: media__1781809034373",
+      "mode": "simple",
+      "created_at": "2026-06-21T20:39:55.392019",
+      "updated_at": "2026-06-21T20:39:55.392019"
     }
   ],
   "chat_messages": [
@@ -236,6 +418,454 @@
       "content": "heloo",
       "citations": null,
       "created_at": "2026-06-18T20:36:26.024519"
+    },
+    {
+      "_id": "08198a77-0423-4488-8bdb-def3c08278b2",
+      "session_id": "efb4d2a6-4aaf-42f0-aa96-400a1dfbdf6c",
+      "role": "user",
+      "content": "hi",
+      "citations": null,
+      "created_at": "2026-06-21T19:30:25.754020"
+    },
+    {
+      "_id": "c84e67cb-9013-4a6f-8526-f8e20beee497",
+      "session_id": "efb4d2a6-4aaf-42f0-aa96-400a1dfbdf6c",
+      "role": "user",
+      "content": "hi",
+      "citations": null,
+      "created_at": "2026-06-21T19:30:49.201562"
+    },
+    {
+      "_id": "9820ac10-7032-4420-a485-74e47eabf750",
+      "session_id": "efb4d2a6-4aaf-42f0-aa96-400a1dfbdf6c",
+      "role": "user",
+      "content": "hi",
+      "citations": null,
+      "created_at": "2026-06-21T19:35:42.401866"
+    },
+    {
+      "_id": "634b2e73-50bc-42f7-aff3-daa739891014",
+      "session_id": "efb4d2a6-4aaf-42f0-aa96-400a1dfbdf6c",
+      "role": "assistant",
+      "content": "Sorry, this information is not available in the uploaded books.",
+      "citations": {
+        "citations": [
+          {
+            "book_title": "media__1781809034201",
+            "book_id": "cbb963e2-1a5d-499e-9b8e-940f51a26824",
+            "page_num": 111,
+            "chapter": "",
+            "excerpt": "____ \n \n \n \n \n \n \n \nName: _________________________ \n \n \n \n \n \n \n \n Please Print \n \n \n \n \n \n \n \nAddress:_______________________________ \n \n______________________________\n_ \n \n \n \n \n \n \n \nDate: _______..."
+          },
+          {
+            "book_title": "media__1781809034201",
+            "book_id": "cbb963e2-1a5d-499e-9b8e-940f51a26824",
+            "page_num": 113,
+            "chapter": "",
+            "excerpt": "____ \n \n \n \n \n \n \n \nName: _________________________ \n \n \n \n \n \n \n \n Please Print \n \n \n \n \n \n \n \nAddress:_______________________________ \n \n______________________________\n_ \n \n \n \n \n \n \n \nDate: _______..."
+          },
+          {
+            "book_title": "media__1781809034201",
+            "book_id": "6c991c74-fd39-4678-bf13-b6a23beb8910",
+            "page_num": 111,
+            "chapter": "",
+            "excerpt": "____ \n \n \n \n \n \n \n \nName: _________________________ \n \n \n \n \n \n \n \n Please Print \n \n \n \n \n \n \n \nAddress:_______________________________ \n \n______________________________\n_ \n \n \n \n \n \n \n \nDate: _______..."
+          },
+          {
+            "book_title": "media__1781809034201",
+            "book_id": "6c991c74-fd39-4678-bf13-b6a23beb8910",
+            "page_num": 113,
+            "chapter": "",
+            "excerpt": "____ \n \n \n \n \n \n \n \nName: _________________________ \n \n \n \n \n \n \n \n Please Print \n \n \n \n \n \n \n \nAddress:_______________________________ \n \n______________________________\n_ \n \n \n \n \n \n \n \nDate: _______..."
+          },
+          {
+            "book_title": "media__1781809034153",
+            "book_id": "7aaae29e-7998-4e50-9850-b27d840221db",
+            "page_num": 152,
+            "chapter": "My History: My Calling",
+            "excerpt": "11 Ibid., 31.\n12 Ibid.\n13 Mtt 22.12.\n14 Bowden, Miniature Lives of the Saints, 447.\n15 Mtt.16.26.\n138\nTelling Pacific Lives"
+          }
+        ]
+      },
+      "created_at": "2026-06-21T19:35:45.498288"
+    },
+    {
+      "_id": "04ee890c-123c-4129-b2ce-5d85f6f7eb39",
+      "session_id": "7df4d8e7-a7cf-4d37-863b-5339a7bdb88e",
+      "role": "user",
+      "content": "hello",
+      "citations": null,
+      "created_at": "2026-06-21T19:43:57.888960"
+    },
+    {
+      "_id": "f11073ba-d9f3-4d2e-b265-1b3d1d4bbba3",
+      "session_id": "7df4d8e7-a7cf-4d37-863b-5339a7bdb88e",
+      "role": "assistant",
+      "content": "Sorry, this information is not available in the uploaded books.",
+      "citations": {
+        "citations": [
+          {
+            "book_title": "media__1781809034373",
+            "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+            "page_num": 15,
+            "chapter": "Prologue",
+            "excerpt": "ill of observation and\ncould not help sharing:\nI almost never speak to people in the street. But some years ago, there was a\nlunar eclipse, and I went outside to view it with my little 20x telescope.\n..."
+          },
+          {
+            "book_title": "media__1781809034373",
+            "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+            "page_num": 18,
+            "chapter": "Prologue",
+            "excerpt": "where the conversation took me, without committing to anything.\nIt was Mendes.\n\u2018Look,\u2019 he told me, without first exchanging pleasantries, \u2018I\u2019ve decided I\u2019m\ngoing to help you, but don\u2019t screw with me! ..."
+          },
+          {
+            "book_title": "media__1781809034373",
+            "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+            "page_num": 28,
+            "chapter": "One Madeira",
+            "excerpt": "zuela. This\ngroup, families like the Pestanas, the Roques, the Berardos, returned to\nconsolidate their wealth and set about improving the island\u2019s infrastructure and\nstabilising the unsteady economy.\n..."
+          },
+          {
+            "book_title": "media__1781809034373",
+            "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+            "page_num": 3,
+            "chapter": "Dedication",
+            "excerpt": "Dedication\nTo R.\nI did say you were not going to appear in the book . . ."
+          },
+          {
+            "book_title": "media__1781809034373",
+            "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+            "page_num": 17,
+            "chapter": "Prologue",
+            "excerpt": "h; there are no pauses in\nhis conversations. Bang, bang, bang and that is it. That is how you speak to\nMendes. Or, more like, how he speaks to you.\nI had already been to Funchal (Madeira) and Lisbon. ..."
+          }
+        ]
+      },
+      "created_at": "2026-06-21T19:44:01.379273"
+    },
+    {
+      "_id": "00016bd7-4c17-4b9f-8e97-80be27d737ad",
+      "session_id": "676773b0-1752-4ffd-8837-93a91453431b",
+      "role": "user",
+      "content": "hello",
+      "citations": null,
+      "created_at": "2026-06-21T19:44:40.634306"
+    },
+    {
+      "_id": "8827a9bc-80d7-4031-8b4b-5975dbf1ca2c",
+      "session_id": "676773b0-1752-4ffd-8837-93a91453431b",
+      "role": "assistant",
+      "content": "Hey there! \ud83d\udc4b I'm ready to spill the tea on whatever questions you have, based *only* on the books you've uploaded. No cap, I'll stick to the script! \ud83d\udcda\u2728 Just hit me with your questions.",
+      "citations": {
+        "citations": [
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 414,
+            "chapter": "page_198",
+            "excerpt": "Blackberry Winter: My Earlier Years, 90, 100, 102\nMelville, Herman, Moby-Dick, 81n\nmenopause, 11\nmenstruation, 11, 82\nMeurant, Victorine, 163-164\nMeyers, Jeffrey, 117\nMiddlebrook, Diane Wood, 14-15\nMi..."
+          },
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 201,
+            "chapter": "page_98",
+            "excerpt": "ree, and my own from ten to seventeen, were spent alone\ntogether.\"\nSteinem avoids some of the pathos inherent in the story by setting her\nrecollections of her mother's life in the wider context of the..."
+          },
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 168,
+            "chapter": "page_79",
+            "excerpt": "approaching the subject.\nWhile Rampersad characteristically puts the best face possible on\nchanging modes, reviewers and readers still chafe at visible\ndifference. Where biographies of women are conce..."
+          },
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 405,
+            "chapter": "page_196",
+            "excerpt": "Frederic, Harold, 87\nFrench, Marilyn, 26n\nThe Women's Room, 28\nFreud, Sigmund, 2, 39\nFreudian family romance, 17-18\nFriday, Nancy, My Mother/My Self, 95\nFriedrich, Otto, Olympia: Paris in the Age of M..."
+          },
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 423,
+            "chapter": "page_200",
+            "excerpt": "Strouse, Jean, Alice James, 121-123\nsuicide, 5, 7, 39-40\nSwift, Jonathan, 33\nT\nTaggard, Genevieve, 3, 128\nTan, Amy, 23, 28\nTannen, Deborah, 87\nTaylor, Anne, Annie Besant: A Biography, 21\nTaylor, Eliza..."
+          }
+        ]
+      },
+      "created_at": "2026-06-21T19:44:44.026265"
+    },
+    {
+      "_id": "cfd9898f-8443-49b0-9406-9f6b1da202fa",
+      "session_id": "676773b0-1752-4ffd-8837-93a91453431b",
+      "role": "user",
+      "content": "how is the book about",
+      "citations": null,
+      "created_at": "2026-06-21T19:45:12.341173"
+    },
+    {
+      "_id": "f127076c-a6ab-4e55-9972-f0898131dfcc",
+      "session_id": "676773b0-1752-4ffd-8837-93a91453431b",
+      "role": "assistant",
+      "content": "Sorry, this information is not available in the uploaded books.",
+      "citations": {
+        "citations": [
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 312,
+            "chapter": "page_149",
+            "excerpt": "flaws of didacticism and sentimentality that sometimes plague\nbiography. The range of excellence possible during the current\nseason's publication of books shows a kind of culmination of effort\nand tal..."
+          },
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 326,
+            "chapter": "page_157",
+            "excerpt": "a book aimed at bestseller status did her self-conscious inquiry a disservice, and she ended\nwith a book that was too innovative for its genre and not innovative\nenough to be considered serious work. ..."
+          },
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 150,
+            "chapter": "page_69",
+            "excerpt": "admits that she is not sure. Important enough to be the focus, and\nperhaps the subject, of an entire book,"
+          },
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 339,
+            "chapter": "page_164",
+            "excerpt": "the McGinniss book purposely insults all the conventions of biography,\nwhile yet being marketed as that genre. Aside from issues of outright\nplagiarism, The Last Brother is an unfortunate example of n..."
+          },
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 326,
+            "chapter": "page_157",
+            "excerpt": "Page 157\nof hair. And like primitive tribal chieftains, both women carry the\nroyal taboo. The tremendous curiosity that surrounds them is a very\nthin covering for an intense envy of their privileges a..."
+          }
+        ]
+      },
+      "created_at": "2026-06-21T19:45:17.363892"
+    },
+    {
+      "_id": "32f0517a-b50f-465b-8ee0-f4af979c14d5",
+      "session_id": "45d8866b-099e-4252-8a33-9e8a21961ff4",
+      "role": "user",
+      "content": "hello",
+      "citations": null,
+      "created_at": "2026-06-21T20:01:24.459028"
+    },
+    {
+      "_id": "43992272-5fbf-409b-b1c7-1c07cc171638",
+      "session_id": "45d8866b-099e-4252-8a33-9e8a21961ff4",
+      "role": "assistant",
+      "content": "Hey there! \ud83d\udc4b What's good?\n\nIt looks like you just dropped a \"hello\" on me, and while I'm here to vibe with you, my superpower is answering questions based *only* on the book content I've got in front of me. Like, I can't spill the tea on how your day's going or what's trending on TikTok, because that's not in my sources, no cap. \ud83d\udcda\n\nSo, if you've got a question about the provided text \u2013 maybe about authors, specific topics, or even page numbers \u2013 hit me up! I'm ready to understood the assignment. Let's get it! \u2728",
+      "citations": {
+        "citations": [
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 414,
+            "chapter": "page_198",
+            "excerpt": "Blackberry Winter: My Earlier Years, 90, 100, 102\nMelville, Herman, Moby-Dick, 81n\nmenopause, 11\nmenstruation, 11, 82\nMeurant, Victorine, 163-164\nMeyers, Jeffrey, 117\nMiddlebrook, Diane Wood, 14-15\nMi..."
+          },
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 201,
+            "chapter": "page_98",
+            "excerpt": "ree, and my own from ten to seventeen, were spent alone\ntogether.\"\nSteinem avoids some of the pathos inherent in the story by setting her\nrecollections of her mother's life in the wider context of the..."
+          },
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 168,
+            "chapter": "page_79",
+            "excerpt": "approaching the subject.\nWhile Rampersad characteristically puts the best face possible on\nchanging modes, reviewers and readers still chafe at visible\ndifference. Where biographies of women are conce..."
+          },
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 405,
+            "chapter": "page_196",
+            "excerpt": "Frederic, Harold, 87\nFrench, Marilyn, 26n\nThe Women's Room, 28\nFreud, Sigmund, 2, 39\nFreudian family romance, 17-18\nFriday, Nancy, My Mother/My Self, 95\nFriedrich, Otto, Olympia: Paris in the Age of M..."
+          },
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 423,
+            "chapter": "page_200",
+            "excerpt": "Strouse, Jean, Alice James, 121-123\nsuicide, 5, 7, 39-40\nSwift, Jonathan, 33\nT\nTaggard, Genevieve, 3, 128\nTan, Amy, 23, 28\nTannen, Deborah, 87\nTaylor, Anne, Annie Besant: A Biography, 21\nTaylor, Eliza..."
+          }
+        ]
+      },
+      "created_at": "2026-06-21T20:01:30.285094"
+    },
+    {
+      "_id": "4f63683e-0ea7-489b-8f57-ff605499ab59",
+      "session_id": "45d8866b-099e-4252-8a33-9e8a21961ff4",
+      "role": "user",
+      "content": "best part of the book",
+      "citations": null,
+      "created_at": "2026-06-21T20:01:39.397971"
+    },
+    {
+      "_id": "a2b5329e-ee87-4f4c-8e15-4224330cb376",
+      "session_id": "45d8866b-099e-4252-8a33-9e8a21961ff4",
+      "role": "assistant",
+      "content": "Okay, so from what's in these texts, it looks like when it comes to Beryl Markham's book, the \"best part\" hits different when she talks about flying.\n\nHere's the tea:\n\n*   **Flying is the Vibe:** The texts drop hints that the real glow-up in Beryl Markham's book is when she dives into the \"almost spiritual adventure of flight.\" Apparently, that's where her \"best self-and the best writing\" really takes off \ud83d\ude80. No cap, Ernest Hemingway himself gave it high praise, so you know it's legit. Before she even learned to fly, more than half the book is about her life, but the flight stuff is where the magic happens \u2728.\n\n*   **Beyond the Page:** More generally, for women's biographies, the texts suggest the \"best part\" is when a book just *gets* you. Like, it's not flexing with fancy words but acts like a clear lens that lets you connect directly with the subject. The books that make you lowkey hungry for more knowledge about women's lives, their stories, and even yourself? Those are the ones understood the assignment \ud83d\udcaf.\n\nSo, if you're looking for the specific highlight in *that* particular book, it's the flight journey. If it's about what makes a book overall awesome, it's that deep, relatable connection it builds with you.\n\n\ud83d\udcd6 Source: 'media__1781809034265', Page 138, 311",
+      "citations": {
+        "citations": [
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 150,
+            "chapter": "page_69",
+            "excerpt": "admits that she is not sure. Important enough to be the focus, and\nperhaps the subject, of an entire book,"
+          },
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 138,
+            "chapter": "page_63",
+            "excerpt": "Markham records, dozens are omitted. Because the book begins with\nher childhood-spent with the native Murani children in the East Africa\nthat became her home when she was four-and includes her career ..."
+          },
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 197,
+            "chapter": "page_96",
+            "excerpt": "ived comparatively little comment.\nWhereas the Wolff books received front-page placement in the New\nYork Times Book Review, Mona Simpson's review of Fierce\nAttachments appeared inside the supplement. ..."
+          },
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 311,
+            "chapter": "page_149",
+            "excerpt": "trayal of a\nplace and time created a second protagonist (the bookshop) in her\nbiography of Sylvia Beach, readers felt the satisfaction of narratives\nthat delivered on their promise (to tell women's li..."
+          },
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 340,
+            "chapter": "page_165",
+            "excerpt": "Page 165\nas hiding places for runaway slaves. Susan Fromberg Schaeffer's First\nNights is a more complex narrating of two women's autobiographies\n(told, by an author, or several authors, as biographies..."
+          }
+        ]
+      },
+      "created_at": "2026-06-21T20:01:45.697722"
+    },
+    {
+      "_id": "c90a69af-0a26-4462-8299-84463242438d",
+      "session_id": "45d8866b-099e-4252-8a33-9e8a21961ff4",
+      "role": "user",
+      "content": "name all the chareacters all the book",
+      "citations": null,
+      "created_at": "2026-06-21T20:02:29.833478"
+    },
+    {
+      "_id": "7ba5070d-e143-4f35-88eb-719c6093e422",
+      "session_id": "45d8866b-099e-4252-8a33-9e8a21961ff4",
+      "role": "assistant",
+      "content": "Okay, bet! So, you wanna know who's who in this book, huh? No cap, it looks like you're asking about all the people mentioned in the index, which is kinda like the OG social media scroll of important names.\n\nBased on the context provided, here's a rundown of the characters/people who get a shout-out:\n\n*   **Abigail Adams**\n*   **Ackroyd, Peter**\n*   **Adams, Henry**\n*   **Adams, John**\n*   **Adams, Lonie**\n*   **Adams, Marion (Clover) Hooper**\n*   **Albee, Edward**\n*   **Alcott, Bronson**\n*   **Alcott, Louisa May**\n*   **Alexander, Meena**\n*   **Algren, Nelson**\n*   **Allen, Paula Gunn**\n*   **Alva Myrdal**\n*   **Alvarez, Julia**\n*   **Andersen, Christopher**\n*   **Anderson, Margaret**\n*   **Angelou, Maya**\n*   **Batten, Jean**\n*   **Beach, Sylvia**\n*   **Beard, Mary Ritter**\n*   **Beckett, Samuel**\n*   **Bell, Vanessa**\n*   **Benedict, Ruth**\n*   **Benstock, Shari**\n*   **Bentley, Joanne**\n*   **Berryman, John**\n*   **Besant, Annie**\n*   **Betts, Doris**\n*   **Blackwell, Elizabeth**\n*   **Blavatsky, Helena**\n*   **Blixen, Karen von (aka Dinesen, Isak)**\n*   **Boas, Franz**\n*   **Bobbe, Dorothie**\n*   **Bogan, Louise**\n*   **Bok, Sissela**\n*   **Boswell, James**\n*   **Bowles, Jane**\n*   **Boyd, Melva Joyce**\n*   **Bradford, Gamaliel**\n*   **Bradstreet, Anne**\n*   **Brightman, Carol**\n*   **Broner, E. M.**\n*   **Colette**\n*   **Compton-Burnette, Ivy**\n*   **Conarroe, Joel**\n*   **Cook, Blanche Wiesen**\n*   **Crabtree, Lotta**\n*   **Crane, Hart**\n*   **Cranston, Sylvia**\n*   **Cronwright-Schreiner, Samuel**\n*   **Cross, John**\n*   **Crusoe, Robinson**\n*   **Dickinson, Emily**\n*   **Eliot, George**\n*   **Flanagan, Hallie**\n*   **Frances E. W. Harper**\n*   **Fuller, Margaret**\n*   **Howe, Julia Ward**\n*   **Howe, Susan**\n*   **Hughes, Ted**\n*   **Humphries, Josephine**\n*   **Hunt, Violet**\n*   **Hurlbert, Ann**\n*   **Hurston, Zora Neale**\n*   **Ione, Carole**\n*   **Irving, John**\n*   **James, Alice**\n*   **James, Henry**\n*   **James, William**\n*   **Janowitz, Tama**\n*   **Jarrell, Randall**\n*   **Jefferson, Thomas**\n*   **Johnson, Samuel**\n*   **McCarthy, Mary**\n*   **Mead, Margaret**\n*   **Roosevelt, Eleanor**\n*   **Schreiner, Olive (aka Ralph Iron)**\n*   **Stafford, Jean**\n\nThis list is lowkey stacked with names from across different fields, from writers and poets to biographers and historical figures. You've got a whole squad mentioned! \ud83d\udcaf\n\n\ud83d\udcd6 Source: 'media__1781809034265', Pages 392, 394, 396, 399, 409",
+      "citations": {
+        "citations": [
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 396,
+            "chapter": "page_194",
+            "excerpt": "Page 194\nBlackwell, Elizabeth, 125\nBlavatsky, Helena, 21\nBlixen, Karen von, see Dinesen, Isak\nBoas, Franz, 128\nBobbe, Dorothie, 3\nbody in biography, 4, 11-12, 115-116, 120-123\nBogan, Louise, 20, 31, 1..."
+          },
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 392,
+            "chapter": "page_193",
+            "excerpt": "Page 193\nIndex\nA\nAckroyd, Peter, 19\nAdams, Abigail, 44, 50-51, 56\nAdams, Henry, 5-6, 52\nAdams, John, 50-51\nAdams, Lonie, 128\nAdams, Marion (Clover) Hooper, 5-6, 52, 122\nAlbee, Edward, Who's Afraid of ..."
+          },
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 394,
+            "chapter": "page_193",
+            "excerpt": "Batten, Jean, 63\nBeach, Sylvia, 31, 125, 139-141, 149\nBeard, Mary Ritter, 160\nBeckett, Samuel, Endgame, 97\nBell, Vanessa, 125-126\nBenedict, Ruth, 124, 127-128\nThe Chrysanthemum and The Sword, 128\nPatt..."
+          },
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 399,
+            "chapter": "page_194",
+            "excerpt": "Colette, 125, 162\ncommunity, x, 28, 124-126, 133\nCompton-Burnette, Ivy, 31-32\nConarroe, Joel, 95-96\nconversion narratives, 1\nCook, Blanche Wiesen, x, 6, 52-56, 107\nEleanor Roosevelt, 31, 135, 150n\nCot..."
+          },
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 409,
+            "chapter": "page_197",
+            "excerpt": "Margaret Mead, A Life, 31, 141-143\nHowe, Julia Ward, 109-110\nMargaret Fuller, 2\nHowe, Susan, My Emily Dickinson, 111\nHughes, Ted, ix, 82, 168\nhumor, 72-75, 88-89\nHumphries, Josephine, 28\nHunt, Violet,..."
+          }
+        ]
+      },
+      "created_at": "2026-06-21T20:02:40.464954"
+    },
+    {
+      "_id": "1f1d6373-d8a0-4ee7-b409-c06e18c0d50b",
+      "session_id": "45d8866b-099e-4252-8a33-9e8a21961ff4",
+      "role": "user",
+      "content": "also tell relations between all the relation between them to",
+      "citations": null,
+      "created_at": "2026-06-21T20:03:09.309788"
+    },
+    {
+      "_id": "9936114f-aeea-466b-98bb-0e5f9e90d5f3",
+      "session_id": "45d8866b-099e-4252-8a33-9e8a21961ff4",
+      "role": "assistant",
+      "content": "Alright, let's break down the squad goals and work-life balance for these folks, based on the texts provided. It's giving \"networking goals\" but make it historical and anthropological, no cap!\n\nHere's the tea on the relationships mentioned:\n\n*   **Margaret Mead's Inner Circle was Lowkey a Vibe Check:**\n    *   **Spouses & Colleagues:** Margaret Mead's personal and professional life were totally intertwined. Two of her three husbands were actually her colleagues! \ud83d\udc40 So, like, imagine marrying your co-worker, but in the anthropology field. That's next level dedication.\n    *   **Friendships:** Many of her ride-or-die intimate friends were also fellow anthropologists. It's like her whole squad understood the assignment, keeping it in the academic fam. One of her \"oldest friends\" even dropped a remark after she passed, showing that bond was deep.\n    *   **Mentor-Mentee:** She was also a student of someone named Benedict. So she knew the drill of learning from the OGs.\n    *   **\"Choreographer\" of Relationships:** The text says her \"art in human relationships was that of the choreographer.\" This isn't about, like, TikTok dances, but more about how she skillfully managed and brought people together, much like a choreographer directs dancers. She probably understood the social dynamics like a master strategist.\n\n*   **Biographers and Their Subjects: It's Complicated:**\n    *   **Howard & Margaret Mead:** Howard, who wrote about Mead, tried to play it cool, claiming Mead was \"not my relative, my friend, my employer, or my teacher.\" So, no emotional baggage, right? But the text spills the tea, saying Howard's denial is kinda sus because they still praised Mead a lot. It's like saying \"no offense\" and then dropping a whole truth bomb.\n    *   **Fitch's Take:** Another biographer, Fitch, believed that biographers actually *need* some kind of emotional link with their subject to truly get it. Kinda like needing to genuinely like the show you're binging to give it a fair review.\n    *   **Agnes DeMille & Martha Graham: Dance Duo Edition:** Agnes DeMille wrote a whole book about Martha Graham. Their relationship was tight because they were both dancers. DeMille was actually Graham's student and saw her mentor age. This story is used as an example to show how women who share work, especially creative or intense work, often form super close bonds. It's like when your gaming squad becomes your real-life besties because you've shared so many intense raid moments.\n\n*   **Other Mentions:**\n    *   Virginia Woolf and Katherine Mansfield get a quick shout-out, but the context doesn't spill any tea on *their* specific relationship, just mentions them in a general way.\n\nSo, essentially, it's a mix of professional connections turning into personal ones, mentor-mentee vibes, and biographers trying to figure out if they should be emotionally invested in their subjects or keep it strictly business. It's giving \"everyone's connected in this academic universe,\" and sometimes those connections hit different! \ud83c\udf10\n\n\ud83d\udcd6 Source: 'media__1781809034265', Page 295, 298, 33, 271",
+      "citations": {
+        "citations": [
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 295,
+            "chapter": "page_141",
+            "excerpt": "e as well as in her personal one. Of Mead's\nthree husbands, two were colleagues, and many of her intimate\nfriendships were with other anthropologists, so inclusion of her work\nwas doubly appropriate.\n..."
+          },
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 298,
+            "chapter": "page_142",
+            "excerpt": "Virginia Woolf and Katherine Mansfield.\nLess directive or dogmatic than some reminiscences might suggest,\nMead's art in human relationships was that of the choreographer. As\none of her oldest friends ..."
+          },
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 33,
+            "chapter": "page_8",
+            "excerpt": "kind, the biographer\nmust work from both matrices of performative identities. The\nbiographer is forced by the results of factual research either to accept\nor to reject the subject's self-definition. I..."
+          },
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 271,
+            "chapter": "page_128",
+            "excerpt": "ley's premise that women who share work-or the\nappreciation of each other's work-often bond intimately, Agnes\nDeMille's 1991 biography of Martha Graham speaks to the fact that\nthey were both dancers. ..."
+          },
+          {
+            "book_title": "media__1781809034265",
+            "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+            "page_num": 150,
+            "chapter": "page_69",
+            "excerpt": "admits that she is not sure. Important enough to be the focus, and\nperhaps the subject, of an entire book,"
+          }
+        ]
+      },
+      "created_at": "2026-06-21T20:03:20.657717"
     }
   ],
   "quizzes": [
@@ -321,6 +951,325 @@
       "score": null,
       "completed_at": null,
       "created_at": "2026-06-18T20:36:51.610178"
+    },
+    {
+      "_id": "13e4eb50-1a6b-425c-a02f-3e0123d17ebe",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "title": "media__1781809034373 \u2014 Medium Quiz",
+      "questions": [
+        {
+          "question": "What was the author's observation about the reception of his book, the first authorized one of 'the Flea', in the Spanish media circus?",
+          "type": "mcq",
+          "options": [
+            "A. It received widespread critical acclaim and was widely read.",
+            "B. C. Almost nobody felt compelled to read it, reflecting the speed of news consumption.",
+            "C. It generated significant debate but was ultimately ignored by most.",
+            "D. It was praised for its objectivity but criticized for its length."
+          ],
+          "correct_answer": "B. C. Almost nobody felt compelled to read it, reflecting the speed of news consumption.",
+          "explanation": "The text states: 'almost nobody felt compelled to read my book, even though it was the first authorised one of \u2018the Flea\u2019. It also reflects the speed with which news is generated and consumed.'",
+          "topic": "Author's experience and media reception",
+          "difficulty": "medium"
+        },
+        {
+          "question": "According to the text, what is a common practice among sports writers regarding the information they possess?",
+          "type": "mcq",
+          "options": [
+            "A. They always reveal the complete truth to maintain journalistic integrity.",
+            "B. They primarily focus on controversial stories, regardless of source quality.",
+            "C. They often tell only a portion of what they know, with many stories known but not published for various reasons.",
+            "D. They are contractually obligated to disclose all information from sources to their editors."
+          ],
+          "correct_answer": "C. They often tell only a portion of what they know, with many stories known but not published for various reasons.",
+          "explanation": "The text states: 'As sports writers, we only tell a portion of what we know. In fact there are almost always two conversations with our sources or interviewees: one with the microphone on and another with it off. Many stories are known but do not come out for a plethora of reasons.'",
+          "topic": "Journalistic practices and ethics",
+          "difficulty": "medium"
+        },
+        {
+          "question": "What did Cristiano Ronaldo initially ask journalist Manu Sainz to do after being sent off against C\u00f3rdoba?",
+          "type": "mcq",
+          "options": [
+            "A. To write an article criticizing the referee's decision in the match.",
+            "B. To help him draft an apology that he intended to publish on Twitter.",
+            "C. To write a few things on his behalf, as he hadn't had time to apologize himself.",
+            "D. To arrange an exclusive interview to explain his actions to the public."
+          ],
+          "correct_answer": "C. To write a few things on his behalf, as he hadn't had time to apologize himself.",
+          "explanation": "The text quotes Ronaldo telling Manu Sainz: 'I want you to write a few things for me. I haven\u2019t had time to apologise and want you to write something.'",
+          "topic": "Journalist-player relationships and media influence",
+          "difficulty": "medium"
+        },
+        {
+          "question": "The author suggests that true objectivity in journalism is an impossibility for what main reason?",
+          "type": "mcq",
+          "options": [
+            "A. Journalists are always biased towards their friends and sources.",
+            "B. The moment one word is chosen over another to describe something, objectivity is lost.",
+            "C. Ethical codes prevent journalists from being fully objective in their reporting.",
+            "D. It is financially unsustainable to be completely objective in the current media landscape."
+          ],
+          "correct_answer": "B. The moment one word is chosen over another to describe something, objectivity is lost.",
+          "explanation": "The text states: 'being objective is an impossibility from the moment one word is chosen over another to describe something.'",
+          "topic": "Journalistic objectivity and language",
+          "difficulty": "medium"
+        },
+        {
+          "question": "What does the author explicitly state about his own ability to be objective when it comes to Cristiano Ronaldo?",
+          "type": "mcq",
+          "options": [
+            "A. He tries his best to maintain objectivity despite external pressures.",
+            "B. He believes complete objectivity is attainable with enough effort and detachment.",
+            "C. He admits he will never be able to nor shall he try to be objective about him.",
+            "D. He claims to be perfectly objective about all players, including Ronaldo, as part of his duty."
+          ],
+          "correct_answer": "C. He admits he will never be able to nor shall he try to be objective about him.",
+          "explanation": "The author states: 'I, for one, will never be able to nor shall I try to be objective when it comes to Cristiano Ronaldo.'",
+          "topic": "Author's personal bias and journalistic stance",
+          "difficulty": "medium"
+        }
+      ],
+      "difficulty": "medium",
+      "total_questions": 5,
+      "score": null,
+      "completed_at": null,
+      "created_at": "2026-06-21T20:27:51.576491"
+    }
+  ],
+  "flashcards": [
+    {
+      "_id": "40aa00cb-a895-4f60-9059-f61b545033cf",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "question": "According to Paco Gonz\u00e1lez, what kind of information should remain private in sports journalism?",
+      "answer": "Paco Gonz\u00e1lez stated that 'dressing-room talk' should remain private and need not be told by journalists.",
+      "difficulty": "easy",
+      "topic": "Sports Journalism Ethics",
+      "mastered": false,
+      "created_at": "2026-06-21T20:11:26.236288"
+    },
+    {
+      "_id": "eea0d2e6-a88e-4e47-86dc-3d47520b8339",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "question": "What is the role of a 'Ronaldista' as described in the text?",
+      "answer": "A 'Ronaldista' is a journalist who defends a player (like Ronaldo) against accusations, acting as a transmission chain for the footballer.",
+      "difficulty": "medium",
+      "topic": "Sports Journalism Roles",
+      "mastered": false,
+      "created_at": "2026-06-21T20:11:26.236288"
+    },
+    {
+      "_id": "db28db5c-becf-4179-abec-eb0ded5fccdf",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "question": "What are the 'two conversations' sports writers often have with their sources?",
+      "answer": "Sports writers often have two conversations: one with the microphone on (for public consumption) and another with it off (for background information or trust-building).",
+      "difficulty": "medium",
+      "topic": "Journalistic Practices",
+      "mastered": false,
+      "created_at": "2026-06-21T20:11:26.236288"
+    },
+    {
+      "_id": "147dd323-7946-41b7-bec6-d79455eecfef",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "question": "List some 'bad' reasons journalists might not publish a known story, according to the author.",
+      "answer": "Bad reasons include not wanting to annoy a friend, lose a source, or the fear of isolation that often accompanies breaking an exclusive.",
+      "difficulty": "medium",
+      "topic": "Journalism Challenges",
+      "mastered": false,
+      "created_at": "2026-06-21T20:11:26.236288"
+    },
+    {
+      "_id": "66fca0ce-ab9a-4cb8-b335-06a6e07807bf",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "question": "The text states that being 'objective' is an impossibility in journalism. Why?",
+      "answer": "Objectivity is impossible from the moment one word is chosen over another to describe something, implying inherent subjectivity in presentation, even if data must be accurate and fair.",
+      "difficulty": "hard",
+      "topic": "Objectivity in Journalism",
+      "mastered": false,
+      "created_at": "2026-06-21T20:11:26.236288"
+    },
+    {
+      "_id": "84b1ac35-68fa-4d1a-aefb-15ab3641f607",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "question": "How does the text describe the influence of the 'person who pays' in journalism?",
+      "answer": "The person who pays calls the shots, defines the parameters of what is and is not true, and treats information as a product to be bought and sold.",
+      "difficulty": "medium",
+      "topic": "Media Influence",
+      "mastered": false,
+      "created_at": "2026-06-21T20:11:26.236288"
+    },
+    {
+      "_id": "789af2a4-4fdb-4f19-968c-a5ecf46fec27",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "question": "Describe the incident involving journalist Manu Sainz and Cristiano Ronaldo mentioned in the text.",
+      "answer": "After being sent off, Cristiano Ronaldo asked Manu Sainz to 'write a few things' for him to apologize, essentially asking Sainz to act as his scribe, though the club later advised using Twitter instead.",
+      "difficulty": "medium",
+      "topic": "Journalist-Athlete Relationships",
+      "mastered": false,
+      "created_at": "2026-06-21T20:11:26.236288"
+    },
+    {
+      "_id": "d282ed7e-39cf-473f-8802-dc7dec6c820c",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "question": "What common industry practice does the author identify regarding journalists' relationship with powerful figures?",
+      "answer": "A certain level of submission is often exchanged for information, which can lead to journalists defending or writing on behalf of players/coaches.",
+      "difficulty": "medium",
+      "topic": "Media Industry Practices",
+      "mastered": false,
+      "created_at": "2026-06-21T20:11:26.236288"
+    },
+    {
+      "_id": "e17e794c-f195-45d9-8a39-fc041fec324a",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "question": "How does the author personally relate to the idea of objectivity regarding figures like Cristiano Ronaldo or Rafa Ben\u00edtez?",
+      "answer": "The author admits they will never be able to nor try to be objective about Cristiano Ronaldo, and explicitly states they defend Rafa Ben\u00edtez 'over and above my journalistic duties' due to a personal 'soft spot' and belief he is unfairly treated.",
+      "difficulty": "hard",
+      "topic": "Personal Bias in Journalism",
+      "mastered": false,
+      "created_at": "2026-06-21T20:11:26.236288"
+    },
+    {
+      "_id": "9eaaed0f-997e-48ea-b395-118ecfb3b0e9",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "2463bd3c-7f7c-40ce-a853-5fd83dcf63f5",
+      "question": "What core ethical dilemma does the author pose about the current state of sports journalism?",
+      "answer": "The author asks: 'Is that intellectual corruption or are we the consequence of how the industry is set up?'",
+      "difficulty": "hard",
+      "topic": "Ethical Dilemmas in Journalism",
+      "mastered": false,
+      "created_at": "2026-06-21T20:11:26.236288"
+    },
+    {
+      "_id": "b7109b3e-1f3c-4bf5-9e7d-16e9675c0add",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+      "question": "According to Dorrit Cohn, what is the main challenge to biography as a stable genre?",
+      "answer": "Dorrit Cohn questions biography as a stable genre by describing various mutations (e.g., historical, fictionalized historical, historicized fictional, and fictional biography), making it difficult for readers to distinguish among these modes.",
+      "difficulty": "medium",
+      "topic": "Genre Theory",
+      "mastered": false,
+      "created_at": "2026-06-21T20:22:13.232566"
+    },
+    {
+      "_id": "552e30ff-506f-40d4-ab6c-7271ced1fc25",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+      "question": "What is the primary task of a historiographer according to the text?",
+      "answer": "The task of the historiographer is to transfer events and facts into the narrative framework of a story.",
+      "difficulty": "easy",
+      "topic": "Historiography",
+      "mastered": false,
+      "created_at": "2026-06-21T20:22:13.232566"
+    },
+    {
+      "_id": "43b69b7a-0f17-43e4-8089-5aa562ae843c",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+      "question": "List three characteristics of popular biography mentioned in the content.",
+      "answer": "Popular biography often simplifies character, seldom attempts to understand the subject's motivations, adopts an excited and persuasive tone, uses slangy language, and aims to feed the reader's voyeuristic appetite.",
+      "difficulty": "medium",
+      "topic": "Popular Biography",
+      "mastered": false,
+      "created_at": "2026-06-21T20:22:13.233279"
+    },
+    {
+      "_id": "ad569183-a8fe-4efa-aefa-989e0ce86c2d",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+      "question": "How does 'good' biography contrast with popular biography regarding complexity?",
+      "answer": "Good biography forces the writer to present real-life problems and complexity, allowing the reader to understand motivations, while popular biography often oversimplifies events and motivations, which can be a falsification.",
+      "difficulty": "medium",
+      "topic": "Biography Criticism",
+      "mastered": false,
+      "created_at": "2026-06-21T20:22:13.233279"
+    },
+    {
+      "_id": "92c61c43-4e1c-4483-85c9-c11ac22d3005",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+      "question": "What concept is introduced to describe biography's role in presenting a self with integrity?",
+      "answer": "Biography is described as the 'enactment of cultural performance,' where the biographer must work with both the subject's life activity and their self-perception, using factual research to accept or reject the subject's self-definition.",
+      "difficulty": "hard",
+      "topic": "Biography Theory",
+      "mastered": false,
+      "created_at": "2026-06-21T20:22:13.233279"
+    },
+    {
+      "_id": "3b35185a-87a3-4f43-801e-13e5b7b55ea2",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+      "question": "What is the 'realist fallacy' in traditional biography?",
+      "answer": "The 'realist fallacy' refers to traditional biography's reliance on the belief in 'a coherent, essentially unchanging and unitary self' that the biography aimed to 'capture.'",
+      "difficulty": "medium",
+      "topic": "Traditional Biography",
+      "mastered": false,
+      "created_at": "2026-06-21T20:22:13.233279"
+    },
+    {
+      "_id": "65b8cf4f-6082-4b0f-9dea-aa9c0605ea01",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+      "question": "How does Joyce Carol Oates describe changes in genre boundaries?",
+      "answer": "Joyce Carol Oates states that 'Like rock strata, genres shift through time. Form and content always seem inevitable, yet the one is easily detached from the other, when purpose and intention alter.'",
+      "difficulty": "medium",
+      "topic": "Genre Theory",
+      "mastered": false,
+      "created_at": "2026-06-21T20:22:13.233279"
+    },
+    {
+      "_id": "f7d1f3bb-6954-4e48-abf9-9be998c613b4",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+      "question": "What is a key criticism of popular biography regarding the depth of understanding of its subjects?",
+      "answer": "Popular biography is criticized for simplifying characters, often leaving the reader with only a sketch instead of a full picture, and seldom attempting to understand *why* the subject acted as they did.",
+      "difficulty": "easy",
+      "topic": "Popular Biography",
+      "mastered": false,
+      "created_at": "2026-06-21T20:22:13.233279"
+    },
+    {
+      "_id": "52ae7602-114e-41dc-a226-c0ff59a53280",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+      "question": "What two main factors, according to the text, prompted the questioning of traditional biography's foundations?",
+      "answer": "The questioning was prompted by traditional biography's reliance on the 'realist fallacy' (believing in a unitary self) and the shift in the reader's concept of the self becoming mutable and flexible.",
+      "difficulty": "hard",
+      "topic": "Critical Theory",
+      "mastered": false,
+      "created_at": "2026-06-21T20:22:13.233279"
+    },
+    {
+      "_id": "d997edbd-6890-48db-bf53-09718b846e8f",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+      "question": "What political aspect is highlighted in the choice of a biographical subject?",
+      "answer": "The choice of a subject is described as a political and class-dependent process, often focusing on 'giant figures' and rarely featuring common individuals, especially women, unless they rise above the ordinary.",
+      "difficulty": "medium",
+      "topic": "Politics of Representation",
+      "mastered": false,
+      "created_at": "2026-06-21T20:22:13.233279"
+    }
+  ],
+  "notes": [
+    {
+      "_id": "0061e8ac-8142-4255-90e4-b3f611cd9c0d",
+      "user_id": "e0cfdbdd-1f6e-4ea8-8d7a-3869ef884635",
+      "book_id": "1d1eef43-cf53-4f13-9990-cae2f52f0bd9",
+      "title": "Study Note",
+      "content": "# The Nature of Biography: Narrative, Ethics, and Form\n\n## Key Concepts\n- Biography involves the historiographer's task of transferring events and facts into a narrative framework.\n- The author/historian holds the power to create their own structure and \"tapestry of information,\" which allows them to challenge merely factual accounts.\n- The biographer's art lies in refashioning and revising the life narrative, aiming to provide more background and insight than the subject may have had.\n- Biographers also function as cultural historians, offering explanations for a subject's choices and enabling readers to evaluate these choices within their cultural context.\n- The stability of biography as a genre is questioned, given its various mutations: historical biography, fictionalized historical biography, historicized fictional biography, and fictional biography, which readers find difficult to distinguish.\n- In practice, the actual expansion and mutation of genres often occur well in advance of critical terminology.\n\n## Important Definitions\n- **Historiographer**: An individual responsible for transferring historical events and facts into a narrative framework or story.\n- **Popular Biography**: A style of biography characterized by simplified characters, limited attempts to understand motivations, an excited and often \"shrill\" tone, slangy language, and a primary purpose of feeding voyeuristic appetites for commercial gain.\n\n## Key Points to Remember\n- Reader expectations significantly influence perceptions of a biographer's relationship to facts and the biographical process.\n- Ethical issues, particularly those surrounding public-versus-private matters and patient-therapist confidentiality (e.g., in *Anne Sexton, A Biography*), can become central media focuses, sometimes overshadowing the core biographical content.\n- Personal or confidential information, despite its ethical implications, is often labeled \"trivial\" and dismissed.\n- Popular biography, while claiming to provide \"all possible information\" in an \"easily readable form,\" often simplifies characters and lacks deep understanding, presenting the biographer as a \"flamboyant truth teller\" for commercial appeal.\n- Contemporary cultural trends show resistance to artistic variety and experimentation, with critics limiting established canons and new directions.\n- A method of curbing artistic experimentation is the \"insidious\" tendency to \"legislate morals,\" often by withholding funds for art or literature deemed offensive.\n- Historically, cultural emphasis on propriety and suitability frequently targets and restricts women's art and women's themes in writing.\n\n## Summary\nBiography is presented as a dynamic and interpretive art form, where the biographer actively shapes facts into a narrative, offering insights and cultural context to a subject's life. The genre's fluidity, encompassing various blends of fact and fiction, challenges traditional definitions and reader expectations. This process is further complicated by significant ethical issues, such as privacy and confidentiality, which can dominate public discourse, alongside external pressures like censorship and the commercial motivations behind popular biography, often leading to simplification and a focus on sensationalism.\n\n---\n\n## Publication Information\n- **Publication Date**: 1994\n- **Library of Congress Classification (LCC)**: CT22.W34 1994eb\n- **Dewey Decimal Classification (DDC)**: 808/.06692\n- **Subjects**: Biography as a literary form, Women--Biography.\n- **Acknowledgements**: The author expresses gratitude for intellectual friendships with fellow women biographers (Emily Toth, Shari Benstock), editor Leslie Mitchner, various colleagues (Melva Boyd, Sharon O'Brien, E. M. Broner, Susan Fromberg Schaeffer, Thadious Davis, Diane Wood Middlebrook, Kelly Cannon, and Sally Greene), the National Endowment for the Humanities for a senior fellowship, and the Rockefeller Study Center in Bellagio, Italy. A section of this work previously appeared in *Narrative 1* (Fall 1993).",
+      "note_type": "manual",
+      "page_ref": null,
+      "chapter_ref": null,
+      "created_at": "2026-06-21T20:25:56.292495",
+      "updated_at": "2026-06-21T20:25:56.292495"
     }
   ]
 }

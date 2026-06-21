@@ -188,7 +188,9 @@ export const booksApi = {
   },
 
   getFileUrl: (bookId: string): string => {
-    return `${process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000"}/api/books/${bookId}/file`;
+    const baseUrl = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000";
+    const token = getToken();
+    return token ? `${baseUrl}/api/books/${bookId}/file?token=${token}` : `${baseUrl}/api/books/${bookId}/file`;
   },
 };
 
@@ -198,30 +200,60 @@ export const booksApi = {
 
 export const chatApi = {
   ask: async (payload: AskPayload): Promise<AskResponse> => {
-    const { data } = await api.post<AskResponse>("/api/chat/ask", {
+    const { data } = await api.post<any>("/api/chat/ask", {
       question: payload.question,
       book_ids: payload.bookIds || [],
       mode: payload.mode || "simple",
       session_id: payload.sessionId || null,
     });
-    return data;
+    return {
+      answer: data.answer,
+      citations: data.citations || [],
+      sessionId: data.session_id,
+      messageId: data.assistant_message_id,
+    };
   },
 
   getSessions: async (): Promise<ChatSession[]> => {
-    const { data } = await api.get<ChatSession[]>("/api/chat/sessions");
-    return data;
+    const { data } = await api.get<any[]>("/api/chat/sessions");
+    return data.map((s) => ({
+      id: s.id,
+      userId: s.user_id,
+      title: s.title,
+      bookIds: s.book_id ? [s.book_id] : [],
+      mode: s.mode as ChatMode,
+      createdAt: s.created_at,
+      updatedAt: s.created_at, // fallback
+      messageCount: 0, // Not provided by backend currently
+    }));
   },
 
   getSession: async (sessionId: string): Promise<ChatSession> => {
-    const { data } = await api.get<ChatSession>(`/api/chat/sessions/${sessionId}`);
-    return data;
+    const { data } = await api.get<any>(`/api/chat/sessions/${sessionId}`);
+    return {
+      id: data.id,
+      userId: data.user_id,
+      title: data.title,
+      bookIds: data.book_id ? [data.book_id] : [],
+      mode: data.mode as ChatMode,
+      createdAt: data.created_at,
+      updatedAt: data.created_at,
+      messageCount: 0,
+    };
   },
 
   getMessages: async (sessionId: string): Promise<ChatMessage[]> => {
-    const { data } = await api.get<ChatMessage[]>(
+    const { data } = await api.get<any[]>(
       `/api/chat/sessions/${sessionId}/messages`
     );
-    return data;
+    return data.map((m) => ({
+      id: m.id,
+      sessionId: m.session_id,
+      role: m.role,
+      content: m.content,
+      citations: m.citations?.citations || m.citations || [],
+      createdAt: m.created_at,
+    }));
   },
 
   deleteSession: async (sessionId: string): Promise<void> => {
@@ -234,12 +266,21 @@ export const chatApi = {
     book_id?: string;
     mode: string;
   }): Promise<ChatSession> => {
-    const { data } = await api.post<ChatSession>("/api/chat/sessions", {
+    const { data } = await api.post<any>("/api/chat/sessions", {
       title: payload.title,
       book_id: payload.book_id || (payload.bookIds && payload.bookIds[0]) || null,
       mode: payload.mode,
     });
-    return data;
+    return {
+      id: data.id,
+      userId: data.user_id,
+      title: data.title,
+      bookIds: data.book_id ? [data.book_id] : [],
+      mode: data.mode as ChatMode,
+      createdAt: data.created_at,
+      updatedAt: data.created_at,
+      messageCount: 0,
+    };
   },
 };
 
@@ -382,10 +423,30 @@ export const notesApi = {
 
 export const analyticsApi = {
   getDashboard: async (days: number = 30): Promise<AnalyticsDashboard> => {
-    const { data } = await api.get<AnalyticsDashboard>("/api/analytics/dashboard", {
+    const { data } = await api.get<any>("/api/analytics/dashboard", {
       params: { days },
     });
-    return data;
+    return {
+      totalReadingTimeMinutes: data.total_reading_minutes || 0,
+      booksCompleted: data.books_completed || 0,
+      questionsAsked: data.questions_asked || 0,
+      averageQuizScore: data.avg_quiz_score || 0,
+      readingStreak: data.reading_streak || 0,
+      dailyReadingData: data.daily_reading_data || [],
+      bookProgressData: data.book_progress?.map((b: any) => ({
+        bookId: b.book_id,
+        bookTitle: b.book_title,
+        progress: b.completion_pct,
+        pagesRead: b.current_page,
+        totalPages: b.total_pages
+      })) || [],
+      timeByBook: data.time_by_book || [],
+      weakAreas: data.weak_areas || [],
+      strongAreas: data.strong_areas || [],
+      achievements: data.achievements || [],
+      quizScoresByBook: data.quiz_scores_by_book || [],
+      recentActivity: data.recent_activity || [],
+    };
   },
 
   logEvent: async (payload: LogEventPayload): Promise<void> => {

@@ -36,6 +36,7 @@ export default function ReaderPage() {
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedMode, setSelectedMode] = useState<ChatMode>("simple");
   const [messages, setMessages] = useState<ChatMessageType[]>([]);
+  const [pdfUrl, setPdfUrl] = useState("");
   const [question, setQuestion] = useState("");
   const [chatLoading, setChatLoading] = useState(false);
   const [sessionId, setSessionId] = useState<string | undefined>(undefined);
@@ -44,6 +45,13 @@ export default function ReaderPage() {
   const { useAskMutation, useMessagesQuery, useCreateSessionMutation } = useChat(sessionId);
   const askMutation = useAskMutation();
   const createSessionMutation = useCreateSessionMutation();
+
+  // Load PDF URL on client to ensure token is available
+  useEffect(() => {
+    if (bookId) {
+      setPdfUrl(booksApi.getFileUrl(bookId));
+    }
+  }, [bookId]);
 
   // Load chat session on mount
   useEffect(() => {
@@ -166,8 +174,6 @@ export default function ReaderPage() {
     );
   }
 
-  const pdfUrl = booksApi.getFileUrl(bookId);
-
   return (
     <div className="h-[calc(100vh-100px)] grid grid-cols-1 lg:grid-cols-2 gap-4">
       {/* LEFT PANEL: PDF Viewer */}
@@ -213,11 +219,13 @@ export default function ReaderPage() {
 
         {/* PDF Document Render */}
         <div className="flex-1 bg-slate-950 relative">
-          <iframe
-            src={`${pdfUrl}#page=${currentPage}`}
-            className="w-full h-full border-none"
-            title={book.title}
-          />
+          {pdfUrl && (
+            <iframe
+              src={`${pdfUrl}#page=${currentPage}`}
+              className="w-full h-full border-none"
+              title={book.title}
+            />
+          )}
         </div>
       </Card>
 
