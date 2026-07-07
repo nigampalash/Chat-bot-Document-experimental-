@@ -1,4 +1,4 @@
-# 📚 BookBuddy AI — "Kindle + ChatGPT for Books"
+# BookBuddy AI — RAG-Powered Conversational Learning Platform"
 
 <div align="center">
   <h3>🤖 AI-Powered Learning Platform</h3>
